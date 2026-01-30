@@ -1,0 +1,7 @@
+langchain-groq
+langchain-mcp-adapters ## Allow us to use MCP properties even in langchain
+## Another Library: FastMCP --> The fast, Pythonic way to build MCP servers and clients.
+## This is a very easy way of creating the MCP tools and all.
+## FastMCP library used to develop ur entire MCP server from scratch.
+mcp ## This mcp library will actually help us to use the package FastMCP itself.
+langgraph
